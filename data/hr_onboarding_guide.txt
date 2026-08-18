@@ -1,0 +1,11 @@
+TechVault New Employee Onboarding Guide
+
+Welcome to TechVault Solutions. This guide covers your first 30 days with the company.
+
+Week 1 - Getting Started: Complete IT setup including laptop configuration, email account, Slack workspace, GitHub access, and VPN credentials. Attend orientation sessions covering company culture, product overview, and team introductions. Complete all mandatory compliance training modules.
+
+Week 2 - Learning the Ropes: Shadow your assigned buddy for hands-on learning about daily workflows. Set up your development environment following the engineering setup guide on Confluence. Complete your first small task labeled good-first-issue in the GitHub project board.
+
+Week 3-4 - Contributing: Begin contributing to your team sprint with assigned user stories. Schedule 1-on-1 meetings with key stakeholders across engineering, product, and design teams. Draft your 90-day goals with your manager.
+
+Administrative Items: Benefits enrollment must be completed within the first 14 days through the BenefitsHub portal. Direct deposit setup through HR portal. Emergency contact information must be provided by end of Week 1. Contact hr-support@techvault.internal for questions.

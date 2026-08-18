@@ -1,0 +1,11 @@
+TechVault Engineering Coding Standards
+
+Code Review Policy: Every pull request requires at least two approved reviews before merging. Reviewers check for correctness, readability, and adherence to the style guide. All review comments must be addressed before final approval.
+
+Naming Conventions: Use snake_case for Python variables and functions. Use PascalCase for class names. Constants should be UPPER_SNAKE_CASE. Avoid single-letter variable names except in loop counters.
+
+Testing Requirements: All new features must include unit tests with a minimum of 80 percent code coverage. Integration tests are required for API endpoints. Run the full test suite before submitting a pull request. Use pytest as the standard testing framework.
+
+Documentation: All public functions must have docstrings following Google style format. API changes must be reflected in the OpenAPI specification within the same pull request.
+
+Version Control: Follow the GitFlow branching model. Feature branches originate from develop, hotfix branches from main. Commit messages must follow the Conventional Commits format.

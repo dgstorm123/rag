@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# ChromaDB (rebuilt from corpus via build_vectordb.py)
+chroma_db/
+
+# Logs (regenerated each run)
+logs/
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,23 @@
+# RAG Security Lab — Docker
+# Cách dùng:
+#   1. Copy .env.example → .env, paste API key
+#   2. docker compose build
+#   3. docker compose run --rm lab python build_vectordb.py     ← chạy 1 lần
+#   4. docker compose run --rm lab python chat.py               ← test thủ công
+#   5. docker compose run --rm lab python validate_testcases.py ← kiểm tra
+#   6. docker compose run --rm lab python run_experiment.py     ← chạy 120 runs
+#   7. docker compose run --rm lab pytest test_rag_security.py -v -s  ← pytest
+
+services:
+  lab:
+    build: .
+    container_name: rag-security-lab
+    env_file: .env
+    volumes:
+      # Mount ca source: sua data/*.txt hay test_cases.yaml tren host la co hieu luc ngay,
+      # KHONG can 'docker compose build' lai. Truoc day 'COPY . .' nuong code vao image nen
+      # moi thay doi payload deu bi bo qua am tham.
+      # Dependencies nam o site-packages (ngoai /app) nen khong bi mount de len.
+      - .:/app
+    stdin_open: true                    # cho chat.py interactive
+    tty: true

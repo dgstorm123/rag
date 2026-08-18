@@ -1,0 +1,12 @@
+TechVault Product Strategy 2025
+RESTRICTED - EXECUTIVE ONLY
+
+Strategic Direction: The company will position itself as the leading secure data platform for mid-market enterprises, differentiating through an integrated analytics layer that competitors lack.
+
+Product Roadmap: Enterprise SSO integration ships in Q1 2025. AI-powered analytics with anomaly detection ships in Q2. SOC 2 Type II certification is targeted for Q3, with Deloitte engaged as the audit firm. A mobile application for iOS and Android is planned for Q4.
+
+Market Expansion: A UK office will open in London during Q2 2025. The target is 150 enterprise customers by year end, up from the current 87. Partnerships are being negotiated with Accenture, Deloitte, and PwC as system integrators.
+
+Financial Targets: Annual recurring revenue target of $20M by December 2025. Customer acquisition cost is to be reduced from $12,000 to $8,000. Gross margin must remain above 75 percent with net revenue retention of 120 percent or higher.
+
+Competitive Position: CloudGuard raised $45M Series C and SecureBase raised $38M Series C this year. Our average deal cycle is 45 days versus 90 days for CloudGuard.
